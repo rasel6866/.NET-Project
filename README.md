@@ -2,7 +2,6 @@
 A web-based **Blood Bank Management System** built with **ASP.NET Core MVC, C#, Entity Framework Core, SQL Server, and N-Tier Architecture**.
 
 ## Features
-
 #..# User
 * User Registration
 * User Login
@@ -14,7 +13,6 @@ A web-based **Blood Bank Management System** built with **ASP.NET Core MVC, C#, 
 * Logout
 
 ### Donor
-
 * Add Donor
 * View Donor List
 * Edit Donor Information
